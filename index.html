@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Οργανωτής Εκπαιδευτικού</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+
+html {
+  background-image: url("classroom.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  position: relative;
+  font-family: 'EB Garamond', serif;
+  color: black; /* Font is now black */
+  background-color: transparent;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.8); /* Background is a semi-transparent white to fade the image */
+  z-index: -1;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Collapsible styles */
+.collapsible {
+  background-color: transparent;
+  color: black; /* Font is now black */
+  cursor: pointer;
+  padding: 8px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 22px;
+  margin-top: 5px;
+  font-family: 'EB Garamond', serif;
+  font-weight: bold;
+}
+
+.active, .collapsible:hover {
+  background-color: rgba(255, 160, 122, 0.5); /* Orange hover effect */
+}
+
+.collapsible:after {
+  content: '\002B';
+  color: black; /* Font is now black */
+  font-weight: bold;
+  float: right;
+  margin-left: 5px;
+}
+
+.active:after {
+  content: "\2212";
+}
+
+.content-links {
+  padding: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+  background-color: transparent;
+  text-align: left;
+}
+
+.content-links a {
+  display: block;
+  padding: 5px 18px;
+  text-decoration: none;
+  color: black; /* Font is now black */
+  font-size: 18px;
+  font-family: 'EB Garamond', serif;
+}
+
+.content-links a:hover {
+  background-color: rgba(255, 160, 122, 0.5); /* Orange hover effect */
+}
+
+footer {
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  background-color: transparent;
+  font-size: 18px;
+  font-family: 'EB Garamond', serif;
+  font-weight: bold;
+  color: black; /* Font is now black */
+}
+
+h1, p {
+    font-family: 'EB Garamond', serif;
+    color: black; /* Font is now black */
+}
+</style>
+</head>
+<body>
+
+<div class="content">
+  <h1>Οργανωτής Εκπαιδευτικού</h1>
+  <p>Παναγιώτης Δόμβρος, Εκπαιδευτικός Αγγλικών & Θεατρολόγος</p>
+
+  <button class="collapsible">Α. Λειτουργίες Εκπαιδευτικού</button>
+  <div class="content-links">
+    <a href="https://panagiotis-domvros.github.io/school-app/" target="_blank">Καταχώριση Ύλης</a>
+    <a href="https://panagiotis-domvros.github.io/MyOwnSchool/" target="_blank">Παρακολούθηση Προόδου</a>
+    <a href="https://pa-domvros.github.io/Lesson-Plan-Organizer/" target="_blank">Σχέδιο Μαθήματος</a>
+    <a href="https://domvrosepimorfosi.github.io/evaluation-students/" target="_blank">Ανατροφοδότηση Μαθητών</a>
+  </div>
+
+  <button class="collapsible">Β. Διδακτικά Αντικείμενα</button>
+  <div class="content-links">
+    <button class="collapsible">1. Αγγλικά</button>
+    <div class="content-links">
+      <a href="https://pa-domvros.github.io/English-Teacher-Aid-Kit/" target="_blank">The English Teacher Aid Kit</a>
+      <a href="https://pdomvros-edu.github.io/Learn-With-Me/" target="_blank">Learn With Me (B2/C2 Exams)</a>
+    </div>
+    <button class="collapsible">2. Ιστορία</button>
+    <div class="content-links">
+      <button class="collapsible">α. Α’ Γυμνασίου</button>
+      <div class="content-links">
+        <a href="#" target="_blank">Οδηγίες – θα αναρτηθεί</a>
+        <a href="#" target="_blank">Βιβλίο – θα αναρτηθεί</a>
+      </div>
+      <button class="collapsible">β. Β’ Γυμνασίου</button>
+      <div class="content-links">
+        <a href="https://pa-domvros.github.io/historyb/21/index.html" target="_blank">Οδηγίες</a>
+        <a href="https://pa-domvros.github.io/historyb/" target="_blank">Βιβλίο</a>
+      </div>
+      <button class="collapsible">γ. Γ’ Γυμνασίου</button>
+      <div class="content-links">
+        <a href="https://panagiotis-domvros.github.io/history3-prog/" target="_blank">Οδηγίες</a>
+        <a href="https://pa-domvros.github.io/historyc/" target="_blank">Βιβλίο</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="collapsible">Γ. Εφαρμογές για Αντικείμενα Γυμνασίου</button>
+  <div class="content-links">
+    <a href="https://pdomvros.github.io/complete-works/" target="_blank">Εκπαιδευτικό Υλικό Γυμνασίου</a>
+  </div>
+
+  <button class="collapsible">Δ. Διοικητικά</button>
+  <div class="content-links">
+    <a href="https://p-domvros.github.io/transition-to-middleschool/" target="_blank">Μετάβαση στο Γυμνάσιο</a>
+    <a href="https://p-domvros.github.io/registration/" target="_blank">Εγγραφές Α Γυμνασίου</a>
+    <a href="https://pdomvros.github.io/exams2025/" target="_blank">Πρόγραμμα Εξετάσεων</a>
+  </div>
+
+  <button class="collapsible">Ε. Επιμόρφωση</button>
+  <div class="content-links">
+    <a href="https://domvrosepimorfosi.github.io/group-work/" target="_blank">Οδηγός Αποτελεσματικής Ομαδοσυνεργατικής Εργασίας</a>
+    <a href="https://domvrosepimorfosi.github.io/B2-2025/" target="_blank">Επιμόρφωση στις Τ.Π.Ε (3η Περίοδος – 2025)</a>
+    <a href="https://domvrosepimorfosi.github.io/evaluation1/" target="_blank">Ρουμπρίκα Αξιολόγησης Εκπαιδευτικού Σεναρίου</a>
+    <a href="https://domvrosepimorfosi.github.io/four-recources/" target="_blank">Το Μοντέλο των Τεσσάρων Πόρων (Luke & Freebody, 1999)</a>
+    <a href="https://domvrosepimorfosi.github.io/DigiComp-Material/" target="_blank">DigComp 2.2 & Διδασκαλία Ξένης Γλώσσας</a>
+    <a href="https://domvrosepimorfosi.github.io/h5p-material/" target="_blank">Εκπαιδευτικές Ασκήσεις</a>
+  </div>
+
+  <button class="collapsible">Στ. Σημειώσεις</button>
+  <div class="content-links">
+    <a href="https://domvroshub.github.io/notes/" target="_blank">Σημειώσεις 1</a>
+  </div>
+
+  <button class="collapsible">Ζ. PyleaMUN</button>
+  <div class="content-links">
+    <a href="https://pyleamun.github.io/pyleamun2026/" target="_blank">PyleaMUN 1</a>
+    <a href="https://pyleamun.github.io/pyleamun2026/" target="_blank">PyleaMUN 2</a>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var coll = document.getElementsByClassName("collapsible");
+  var i;
+
+  for (i = 0; i < coll.length; i++) {
+    coll[i].addEventListener("click", function() {
+      this.classList.toggle("active");
+      var content = this.nextElementSibling;
+      if (content.style.maxHeight){
+        content.style.maxHeight = null;
+      } else {
+        content.style.maxHeight = "2000px";
+      }
+    });
+  }
+});
+</script>
+
+<footer>✨✍️ Created by Panagiotis Domvros, English and Drama Teacher, All Rights Reserved ✍️✨</footer>
+
+</body>
+</html>
